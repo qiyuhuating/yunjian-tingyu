@@ -61,7 +61,7 @@ try{const result=await page.evaluate(async()=>{
  const commandSaved=(await a.readLocal(commandOwner)).state;
  if(commandSaved.mediaOutbox[0].phase!=='completed'||commandSaved.mediaOutbox[0].outputId!==outputId||!commandSaved.threads[commandThread].some(m=>m.id===outputId)||!await a.getAsset(commandOwner,commandStaged.result.url))throw Error('Command media and receipt were not saved together');
  checks.push('真实 IndexedDB：AI 命令图片、Outbox 回执与消息一次写入；中断后全部回滚');
- const boundedOwner='budget-persist-29',bounded=a.freshState(),bThread=bounded.primary;
+ const boundedOwner='budget-persist-29',bounded=a.ensureTestCharacters(a.freshState(),2),bThread=bounded.primary;
  bounded.threads[bThread].push({id:'bounded-original',role:'user',kind:'text',text:'bounded request',timestamp:1,failed:true});
  a.beginTurn(bounded,{userId:'bounded-original',thread:bThread,mode:'chat',speakers:[bThread]});
  bounded.turnReceipts[0].attempts=a.MAX_TURN_REQUEST_ATTEMPTS;

@@ -12,3 +12,5 @@ export {beginTurn,markRequesting,MAX_TURN_REQUEST_ATTEMPTS} from '../../outputs/
 export {MAX_MEDIA_REQUEST_ATTEMPTS} from '../../outputs/mori-phone/lib/media-outbox';
 export {planAgentReview,authorizeAgentResume,MAX_AGENT_REQUEST_ATTEMPTS} from '../../outputs/mori-phone/lib/agent-orchestrator';
 export {putWorkspace} from '../../outputs/mori-phone/lib/agent-workspace';
+
+export {ensureTestCharacters} from '../../outputs/mori-phone/scripts/test-characters.mjs';
