@@ -14,8 +14,8 @@
   {
     "path": ".github/workflows/build-agent-v003-candidate.yml",
     "description": "0.0.3 独立包完整回归、复用既有签名并校验升级一致性的候选构建；不自动发布；路径：.github/workflows/build-agent-v003-candidate.yml",
-    "bytes": 9409,
-    "sha256": "2bf8f02b3be8675c4cd33493e738035c6569c584952c8935f18a5ae3edf773ea"
+    "bytes": 13646,
+    "sha256": "fbecd59acfd0b9adfb6f174c5761d21d3f82ac11a0c63645e29398b1b5a59182"
   },
   {
     "path": ".github/workflows/release-standalone-v002.yml",
@@ -26,8 +26,8 @@
   {
     "path": ".github/workflows/sync-inventory.yml",
     "description": "架构开发分支自动同步严格文件清单的安全工作流；路径：.github/workflows/sync-inventory.yml",
-    "bytes": 1538,
-    "sha256": "563d77c017f0552db593e0e928d818a2db7da7873c8cf95794689eabbd52cf48"
+    "bytes": 1906,
+    "sha256": "2e56ebcb43de413b348021d8854978b5271af78707e70b6053da48bc3fcbfacf"
   },
   {
     "path": ".github/workflows/verify.yml",
@@ -68,8 +68,8 @@
   {
     "path": "docs/0.0.3-agent-candidate-acceptance.md",
     "description": "聊天与Agent完整祖先链、证据等级和可升级签名候选的验收边界；路径：docs/0.0.3-agent-candidate-acceptance.md",
-    "bytes": 1962,
-    "sha256": "1dfa0d86e7fe938c633d648967af83f2654c024669d5ff5e5fc15d53fef684fb"
+    "bytes": 2989,
+    "sha256": "37c60cbb014857f052e265957dae7bb2cb4b29abf5f590ba776f354e75a3ae05"
   },
   {
     "path": "docs/0.0.3-rc2-android-emulator-acceptance.md",
@@ -80,8 +80,8 @@
   {
     "path": "docs/2026-10-10-draft-integration-review.md",
     "description": "今日草稿质量审查、修复归属、回归证据与真机待验收范围；路径：docs/2026-10-10-draft-integration-review.md",
-    "bytes": 3912,
-    "sha256": "6fac9be8b3fa635d979ce16a2e153ec31d922da2318527047440a6fead3757a3"
+    "bytes": 5212,
+    "sha256": "912bcfb86231945a8f8e04888f36de1cd3a351affb744326d6bfd2da2dbdf803"
   },
   {
     "path": "docs/API连接与设置重设计-2026-10-09.md",
@@ -392,8 +392,8 @@
   {
     "path": "docs/可靠回合与Agent工作区-2026-10-10.md",
     "description": "回合持久化、Agent 工具边界和真实验收范围；路径：docs/可靠回合与Agent工作区-2026-10-10.md",
-    "bytes": 10365,
-    "sha256": "66854590c5ffa74785a732842f6962ec0a383990ba1b045dcdb0600f3be2b71a"
+    "bytes": 11734,
+    "sha256": "97d41eec4c2d31cd77a6fc671c9f78172369ecc99f4e465323f35877a7d0737e"
   },
   {
     "path": "docs/审计计划落实记录.md",
@@ -944,8 +944,8 @@
   {
     "path": "outputs/mori-phone/app/chat.tsx",
     "description": "聊天与群聊发送、原生媒体收发及附件跟进；允许角色级模型独立连接；路径：outputs/mori-phone/app/chat.tsx",
-    "bytes": 39464,
-    "sha256": "03b2d9a74e2c092db696c66e6a3f5314cc3fa1a767fb0037ac5acb9e1782729f"
+    "bytes": 39966,
+    "sha256": "ed5254edaacf066b967f35e49555dbbefbf6df946c2b58241ac5014bcd40990c"
   },
   {
     "path": "outputs/mori-phone/app/chatgpt-auth.ts",
@@ -1310,8 +1310,8 @@
   {
     "path": "outputs/mori-phone/lib/agent-orchestrator.ts",
     "description": "有界的多角色文件审阅、交接、角色独立模型和执行记录；路径：outputs/mori-phone/lib/agent-orchestrator.ts",
-    "bytes": 9718,
-    "sha256": "07e942d6c05fb7574b005f2603f95be960c7398c60e140b7621fd44bd93599b6"
+    "bytes": 10142,
+    "sha256": "ad5acf27c45c2b77344c63100033d3f61c0166248da6b27732ab4dccfaf63e00"
   },
   {
     "path": "outputs/mori-phone/lib/agent-workspace.ts",
@@ -1382,8 +1382,8 @@
   {
     "path": "outputs/mori-phone/lib/character-memory.ts",
     "description": "原话证据、任务基线、时间检查点和满库整批原子的独立角色记忆更新；路径：outputs/mori-phone/lib/character-memory.ts",
-    "bytes": 5607,
-    "sha256": "f1275032bd3e5be6a697aa6f3cae717ec4dfdca58fe91deeb0391db6910bed71"
+    "bytes": 5736,
+    "sha256": "b14a14466b54b88b3e4be59ffc01e77362b9d6ed29efb90c3e8730767845bfa8"
   },
   {
     "path": "outputs/mori-phone/lib/chat-maintenance.ts",
@@ -1448,8 +1448,8 @@
   {
     "path": "outputs/mori-phone/lib/continuity.ts",
     "description": "长期记忆与旧对话检索、重复识别和可验证原消息的阶段摘要任务；路径：outputs/mori-phone/lib/continuity.ts",
-    "bytes": 6172,
-    "sha256": "73d323343274a8fb812ab87c210ff2370a498a8fbc1ffa68da311e98e2022eb6"
+    "bytes": 6911,
+    "sha256": "c38cbfa8848ca98c20962452b83e425fec2ae611cd420e572fa9609bcb20cb14"
   },
   {
     "path": "outputs/mori-phone/lib/conversation-reply.ts",
@@ -1526,8 +1526,8 @@
   {
     "path": "outputs/mori-phone/lib/media-outbox.ts",
     "description": "持久化媒体任务、代次隔离、人工续接与交付结果回执；路径：outputs/mori-phone/lib/media-outbox.ts；路径：outputs/mori-phone/lib/media-outbox.ts",
-    "bytes": 3009,
-    "sha256": "46f0c5c3f7b73ec51bb2ae5c34d642500033125965acfe317f503fe3f088ff49"
+    "bytes": 3293,
+    "sha256": "99c276506adcf4d0fa59c88129d98f78ba39d78ac975730c71740b51f7d8be4c"
   },
   {
     "path": "outputs/mori-phone/lib/media-validation.ts",
@@ -1550,8 +1550,8 @@
   {
     "path": "outputs/mori-phone/lib/phone-model.ts",
     "description": "手机状态契约，加入可选的主题恢复版本以兼容旧备份和升级数据；路径：outputs/mori-phone/lib/phone-model.ts",
-    "bytes": 14314,
-    "sha256": "be66ee0ac124f703388b6b18bb16d3087023c9b34c705fecdaf2e22f8118f1d6"
+    "bytes": 14373,
+    "sha256": "69ae52108fe9b84298f6a5ef2ca6fc974d186775294b32dd6727aa070197bcb7"
   },
   {
     "path": "outputs/mori-phone/lib/provider-adapter.ts",
@@ -1622,8 +1622,8 @@
   {
     "path": "outputs/mori-phone/lib/turn-receipts.ts",
     "description": "持久化回合发送回执、角色游标、显式重试与不确定计费保护；路径：outputs/mori-phone/lib/turn-receipts.ts",
-    "bytes": 4666,
-    "sha256": "b07034e7225e1672041e447b29fb88c88ef3bb871c7a3d074c61f69ebe90a242"
+    "bytes": 4968,
+    "sha256": "6fed1e3009a3f620dcda00fc12590fb17eb6910ad89e9d92c2df5c831e9bd406"
   },
   {
     "path": "outputs/mori-phone/lib/world-info.ts",
@@ -1844,8 +1844,8 @@
   {
     "path": "outputs/mori-phone/scripts/verify-agents.mjs",
     "description": "文件工作区、工具权限、多角色交接和记忆来源回归；路径：outputs/mori-phone/scripts/verify-agents.mjs",
-    "bytes": 21115,
-    "sha256": "1468cc3d38bf1ab9b61f264138f793e739e71fc7b8feb520b25f1dcfaea84746"
+    "bytes": 22039,
+    "sha256": "b21e79ce9da62377bb82bc46080710fb30fbf829bbdfec6e400e9096dcda78a5"
   },
   {
     "path": "outputs/mori-phone/scripts/verify-backup.mjs",
@@ -1862,8 +1862,8 @@
   {
     "path": "outputs/mori-phone/scripts/verify-companion.mjs",
     "description": "21项独立角色连接、锁定记忆、原文更正、群聊节奏及权限回归；路径：outputs/mori-phone/scripts/verify-companion.mjs",
-    "bytes": 16325,
-    "sha256": "3cef8dc2ecb91579c9a6e65061532c13d0f02234f435ee2164942196874a023c"
+    "bytes": 16973,
+    "sha256": "56d1c9281cd522d79b2e3fea682ce0fa63d5bab0ff0a3d3f72271df6875cc112"
   },
   {
     "path": "outputs/mori-phone/scripts/verify-connections.mjs",
@@ -1892,8 +1892,8 @@
   {
     "path": "outputs/mori-phone/scripts/verify-media.mjs",
     "description": "11 项媒体协议、能力提示、原生媒体与后台摘要并发检查；路径：outputs/mori-phone/scripts/verify-media.mjs",
-    "bytes": 8678,
-    "sha256": "5d1f29ca72cc669f5e9cdefe7d5c408d7052bcd5e29086590e2f8448dcc64ea5"
+    "bytes": 9150,
+    "sha256": "1160ad7b72a4ba3ef5205c8e6f8d671debf6f82f15e2f7b32872997775f15014"
   },
   {
     "path": "outputs/mori-phone/scripts/verify-p0.mjs",
@@ -1910,8 +1910,8 @@
   {
     "path": "outputs/mori-phone/scripts/verify-receipts.mjs",
     "description": "崩溃恢复、重复请求保护、持久化发言人游标回归；路径：outputs/mori-phone/scripts/verify-receipts.mjs",
-    "bytes": 6715,
-    "sha256": "bc271ac575819dda9c01b9b5f67c1aea7777ee48b1e50d2723a21b42f5c94066"
+    "bytes": 7794,
+    "sha256": "58e7e27d104076a76e164c1e4ce12cb83e87dbb299424be6f7bf47a353e42a9d"
   },
   {
     "path": "outputs/mori-phone/scripts/verify-review.mjs",
@@ -2420,8 +2420,8 @@
   {
     "path": "work/qa/android-upgrade-smoke.py",
     "description": "仅合成数据的 Android UI 升级、纸条与草稿保留及 force-stop 回归；路径：work/qa/android-upgrade-smoke.py",
-    "bytes": 7997,
-    "sha256": "49f813abae72c34c91559250e0e0c90a453b38732ed002c8650088f1ce420d48"
+    "bytes": 9889,
+    "sha256": "f23c38190a13792418314ee79c210c71e17544985b0b6bd129e1e605bf93fe18"
   },
   {
     "path": "work/qa/android.mjs",
@@ -2486,8 +2486,8 @@
   {
     "path": "work/qa/features.mjs",
     "description": "实际页面与媒体17项回归，刷新前验证持久化并定位已保存的流式消息；路径：work/qa/features.mjs",
-    "bytes": 23770,
-    "sha256": "4218268339333538cb238484639ba423e21920ac1174b7a1d7c85ad47e0757c3"
+    "bytes": 24530,
+    "sha256": "d89557b49035ec8a8835a84e8f0eeec5f465d5085d95a904d7d58c78075146e3"
   },
   {
     "path": "work/qa/fixtures/encrypted.pdf",
@@ -2726,14 +2726,14 @@
   {
     "path": "work/qa/storage-entry.ts",
     "description": "真实存储回归的状态附件、ZIP及仓库模板捕获与删除测试导出入口；路径：work/qa/storage-entry.ts",
-    "bytes": 627,
-    "sha256": "4e05a478e663a9af32134fcb98664e0af69646466da97af5ce7570698e67c726"
+    "bytes": 1233,
+    "sha256": "ecd2433b35eb3b8c500744b36e3c73d3fe767d1de93c64414629ac49a43f9486"
   },
   {
     "path": "work/qa/storage.mjs",
     "description": "13项IndexedDB与备份回归，验证卡片草稿头像重映射和最后引用删除后的附件回收；路径：work/qa/storage.mjs",
-    "bytes": 14491,
-    "sha256": "f723eb9e719d83703be148c96505a5e2e051f0929cfb9792e223cccf32b13ac5"
+    "bytes": 18869,
+    "sha256": "ec6fe4a6c86b26d2f5799b4be2f6002f32bf2f53016fa237117bcee0941a0bf9"
   },
   {
     "path": "work/qa/ui-group.mjs",
